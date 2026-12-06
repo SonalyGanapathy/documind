@@ -1,0 +1,11 @@
+{"question": "How many days of paid annual leave do full-time employees get?", "expected": "24 days per calendar year.", "source": "northwind_employee_handbook.md"}
+{"question": "How many unused leave days can be carried forward?", "expected": "Up to 8 days; the rest lapse on 31 December.", "source": "northwind_employee_handbook.md"}
+{"question": "When is a medical certificate needed for sick leave?", "expected": "For sick leave longer than 3 consecutive days.", "source": "northwind_employee_handbook.md"}
+{"question": "What is the parental leave for the primary caregiver?", "expected": "26 weeks, fully paid.", "source": "northwind_employee_handbook.md"}
+{"question": "What is the deadline for submitting business expenses?", "expected": "Within 30 days of the expense date.", "source": "northwind_employee_handbook.md"}
+{"question": "What is the meal allowance for international business travel?", "expected": "USD 60 per day.", "source": "northwind_employee_handbook.md"}
+{"question": "How much is the annual learning budget?", "expected": "₹50,000 per employee per year.", "source": "northwind_employee_handbook.md"}
+{"question": "How quickly must a lost laptop be reported?", "expected": "Within 1 hour of discovery, to security@northwindlabs.example.", "source": "northwind_employee_handbook.md"}
+{"question": "What is the notice period after confirmation?", "expected": "60 days.", "source": "northwind_employee_handbook.md"}
+{"question": "What are the core collaboration hours?", "expected": "11:00 AM to 4:00 PM.", "source": "northwind_employee_handbook.md"}
+{"question": "What is the company's policy on stock options?", "expected": "Not covered in the documents; the system should say it couldn't find this.", "source": null}
